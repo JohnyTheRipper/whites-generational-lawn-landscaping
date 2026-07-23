@@ -10,7 +10,7 @@ const siteRoot = business.seo.siteUrl.replace(/\/$/, "");
 export const metadata: Metadata = {
   title: "Gallery",
   description:
-    "Project gallery placeholders for lawn mowing, mulching, pine straw, decorative rock, planting, shrub trimming, weed removal, and seasonal cleanup work.",
+    "Photo gallery for White's Generational Lawn & Landscaping, including lawn mowing, landscaping, shrub trimming, and property-care visuals.",
   alternates: {
     canonical: `${siteRoot}/gallery/`
   }
@@ -23,11 +23,11 @@ export default function GalleryPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-black uppercase tracking-[0.16em] text-brand-leaf">Gallery</p>
           <h1 className="mt-3 max-w-4xl text-4xl font-black tracking-normal sm:text-5xl">
-            A project gallery ready for real completed-work photos.
+            Photos that show the kind of clean property care customers can ask about.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-7 text-white/75">
-            Current images are replaceable placeholders. Do not treat them as actual White&apos;s
-            Generational project photos.
+            The gallery uses the supplied business images available for the site. More completed-work
+            photos can be added as they are approved.
           </p>
         </div>
       </section>
@@ -36,8 +36,8 @@ export default function GalleryPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading eyebrow="Categories" title="Work to Feature">
             <p>
-              The gallery supports project images, short captions, service categories, general area
-              labels, and before/after labels where real photos are available.
+              Browse lawn-care and landscaping visuals, then call or text if you want to discuss
+              similar work for your property.
             </p>
           </SectionHeading>
           <div className="mt-8 flex flex-wrap gap-3">
@@ -73,7 +73,7 @@ export default function GalleryPage() {
           <div className="flex flex-col gap-3 sm:flex-row">
             <a
               href={`tel:${business.phoneE164}`}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-forest px-5 py-3 text-sm font-black text-white transition hover:bg-brand-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-red px-5 py-3 text-sm font-black text-white transition hover:bg-brand-redDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
               Call or Text

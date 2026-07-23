@@ -37,7 +37,7 @@ export default function AccessibilityPage() {
         </div>
         <Link
           href="/"
-          className="mt-10 inline-flex rounded-md bg-brand-forest px-5 py-3 text-sm font-black text-white transition hover:bg-brand-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
+          className="mt-10 inline-flex rounded-md bg-brand-red px-5 py-3 text-sm font-black text-white transition hover:bg-brand-redDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
         >
           Back to Home
         </Link>

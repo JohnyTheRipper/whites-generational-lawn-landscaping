@@ -18,9 +18,10 @@ const requiredFiles = [
   "areas/piney-green/index.html",
   "privacy/index.html",
   "accessibility/index.html",
-  "images/lawn-hero.svg",
-  "images/property-care.svg",
-  "gallery/lawn-mowing-placeholder.svg",
+  "images/banner.jpg",
+  "images/flat_lawn_1.jpg",
+  "images/Bushes_1.jpg",
+  "images/Icon+Logo.jpg",
   "404.html",
   "robots.txt",
   "sitemap.xml"
@@ -55,6 +56,12 @@ if (!fs.existsSync(outDir)) {
   for (const file of requiredFiles) {
     if (!fs.existsSync(path.join(outDir, file))) {
       errors.push(`Missing exported file: ${file}`);
+    }
+  }
+
+  for (const adFile of ["images/AD_1.jpg", "images/AD_2.jpg", "images/AD_3.jpg", "images/AD_4.jpg"]) {
+    if (fs.existsSync(path.join(outDir, adFile))) {
+      errors.push(`Ad reference image should not be exported publicly: ${adFile}`);
     }
   }
 

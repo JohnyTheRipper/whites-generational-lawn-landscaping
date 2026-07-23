@@ -37,7 +37,7 @@ export function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-brand-forestDark text-white shadow-lg shadow-black/20 backdrop-blur">
+      <header className="sticky top-0 z-50 border-b-2 border-brand-red bg-brand-ink text-white shadow-lg shadow-black/20 backdrop-blur">
         <div className="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           <Logo compact />
           <nav className="hidden items-center gap-5 lg:flex" aria-label="Primary navigation">
@@ -61,7 +61,7 @@ export function Header() {
             </a>
             <Link
               href="/contact"
-              className="hidden items-center gap-2 rounded-md bg-brand-forest px-4 py-3 text-sm font-black text-white shadow-sm transition hover:bg-brand-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf md:inline-flex"
+              className="hidden items-center gap-2 rounded-md bg-brand-red px-4 py-3 text-sm font-black text-white shadow-sm transition hover:bg-brand-redDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf md:inline-flex"
             >
               {business.primaryCta}
             </Link>
@@ -81,7 +81,7 @@ export function Header() {
         {isOpen ? (
           <div
             id="mobile-navigation"
-            className="border-t border-white/10 bg-brand-forestDark px-4 pb-5 pt-2 lg:hidden"
+            className="border-t border-white/10 bg-brand-ink px-4 pb-5 pt-2 lg:hidden"
           >
             <nav className="mx-auto grid max-w-7xl gap-1" aria-label="Mobile navigation">
               {navItems.map((item) => (
@@ -97,7 +97,7 @@ export function Header() {
               <div className="mt-3 grid grid-cols-2 gap-3">
                 <a
                   href={`tel:${business.phoneE164}`}
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-forest px-4 py-3 text-sm font-black text-white transition hover:bg-brand-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-leaf"
+                  className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-red px-4 py-3 text-sm font-black text-white transition hover:bg-brand-redDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-leaf"
                   onClick={() => setIsOpen(false)}
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
@@ -117,11 +117,11 @@ export function Header() {
         ) : null}
       </header>
 
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-brand-forestDark px-3 py-3 shadow-[0_-10px_30px_rgba(5,46,22,0.24)] sm:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-50 border-t-2 border-brand-red bg-brand-ink px-3 py-3 shadow-[0_-10px_30px_rgba(5,46,22,0.24)] sm:hidden">
         <div className="grid grid-cols-2 gap-3">
           <a
             href={`tel:${business.phoneE164}`}
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-brand-forest px-4 py-3 text-sm font-black text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-leaf"
+            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-brand-red px-4 py-3 text-sm font-black text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-leaf"
           >
             <Phone className="h-4 w-4" aria-hidden="true" />
             Call

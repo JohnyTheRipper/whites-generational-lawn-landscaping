@@ -342,7 +342,7 @@ export function QuoteForm() {
         <button
           type="submit"
           disabled={submitStatus === "submitting"}
-          className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-forest px-5 py-3 text-base font-black text-white transition hover:bg-brand-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf disabled:cursor-not-allowed disabled:opacity-70"
+          className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-red px-5 py-3 text-base font-black text-white transition hover:bg-brand-redDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf disabled:cursor-not-allowed disabled:opacity-70"
         >
           {deliveryEnabled ? (
             <Send className="h-5 w-5" aria-hidden="true" />
@@ -425,7 +425,7 @@ function FallbackContactActions({
       {smsHref ? (
         <a
           href={smsHref}
-          className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-forest px-4 py-3 text-sm font-black text-white hover:bg-brand-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
+          className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-red px-4 py-3 text-sm font-black text-white hover:bg-brand-redDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
         >
           <MessageSquare className="h-4 w-4" aria-hidden="true" />
           Text Request

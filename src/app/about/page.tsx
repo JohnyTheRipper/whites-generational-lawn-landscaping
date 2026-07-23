@@ -65,7 +65,7 @@ export default function AboutPage() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href={`tel:${business.phoneE164}`}
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-forest px-5 py-3 text-sm font-black text-white transition hover:bg-brand-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-red px-5 py-3 text-sm font-black text-white transition hover:bg-brand-redDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
               >
                 <Phone className="h-4 w-4" aria-hidden="true" />
                 Call or Text
@@ -81,11 +81,11 @@ export default function AboutPage() {
           </div>
           <figure className="relative min-h-[420px] overflow-hidden rounded-lg bg-brand-forestDark shadow-rugged">
             <Image
-              src={assetPath("/images/property-care.svg")}
-              alt="Illustration of lawn care, mulch beds, shrubs, and cleanup tools"
+              src={assetPath("/images/Bushes_1.jpg")}
+              alt="Trimmed shrubs beside a maintained lawn and landscape bed edge"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover"
+              className="object-cover object-center"
             />
           </figure>
         </div>

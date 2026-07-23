@@ -18,11 +18,6 @@ export function GalleryCard({ item }: { item: GalleryItem }) {
           <span className="rounded bg-brand-forestDark/90 px-3 py-1 text-xs font-black uppercase tracking-[0.12em] text-white">
             {item.label}
           </span>
-          {item.placeholder ? (
-            <span className="rounded bg-brand-cream px-3 py-1 text-xs font-black uppercase tracking-[0.12em] text-brand-soil">
-              Replace photo
-            </span>
-          ) : null}
         </div>
       </div>
       <div className="px-4 py-4">

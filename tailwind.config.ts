@@ -6,32 +6,35 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          forest: "#14532d",
-          forestDark: "#052e16",
-          moss: "#365314",
-          leaf: "#84cc16",
-          navy: "#052e16",
-          teal: "#14532d",
-          aqua: "#84cc16",
-          blue: "#14532d",
-          blueDark: "#365314",
-          charcoal: "#1f2937",
-          graphite: "#111827",
+          forest: "#156a1d",
+          forestDark: "#06140a",
+          moss: "#244f13",
+          leaf: "#79c619",
+          red: "#d71920",
+          redDark: "#9f1117",
+          ink: "#050505",
+          navy: "#06140a",
+          teal: "#156a1d",
+          aqua: "#79c619",
+          blue: "#156a1d",
+          blueDark: "#244f13",
+          charcoal: "#151515",
+          graphite: "#050505",
           cream: "#fefce8",
           shell: "#fefce8",
-          mist: "#f7fee7",
+          mist: "#f6fee7",
           tan: "#d6c2a1",
           soil: "#7c2d12",
           gold: "#a16207",
           bronze: "#a16207",
-          silver: "#d9e2cc",
-          line: "#d9e2cc",
-          white: "#fffef5"
+          silver: "#d8e5cc",
+          line: "#d8e5cc",
+          white: "#fffdf7"
         }
       },
       boxShadow: {
-        soft: "0 18px 45px rgba(20, 83, 45, 0.12)",
-        rugged: "0 22px 55px rgba(5, 46, 22, 0.2)"
+        soft: "0 18px 45px rgba(6, 20, 10, 0.12)",
+        rugged: "0 24px 60px rgba(5, 5, 5, 0.26)"
       }
     }
   },

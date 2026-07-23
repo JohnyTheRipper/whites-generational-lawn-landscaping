@@ -2,7 +2,7 @@
 
 Mobile-first Next.js static website for White's Generational Lawn & Landscaping, Inc. in Jacksonville, North Carolina. This project was copied from an existing example site and then reworked in this separate directory so the original websites remain untouched.
 
-The site focuses on free on-site estimate requests, verified services, project-photo placeholders, Jacksonville and Piney Green service-area content, and straightforward local lawn-care messaging.
+The site focuses on free on-site estimate requests, verified services, supplied lawn and landscaping photos, Jacksonville and Piney Green service-area content, and straightforward local lawn-care messaging.
 
 ## Tech Stack
 
@@ -42,13 +42,14 @@ The current phone number, email address, Jacksonville NC location, Piney Green N
 
 ## Visual Assets
 
-Placeholder lawn and landscaping visuals live in:
+Supplied public images used by the site:
 
-- `public/images/lawn-hero.svg`
-- `public/images/property-care.svg`
-- `public/gallery/*-placeholder.svg`
+- `public/images/flat_lawn_1.jpg`
+- `public/images/Bushes_1.jpg`
+- `public/images/banner.jpg`
+- `public/images/Icon+Logo.jpg`
 
-These are clearly labeled as placeholders in the UI. Replace them with owner-approved real project photos when available. Do not present stock or placeholder images as completed customer work.
+`reference/ads/AD_1.jpg` and `reference/ads/AD_2.jpg` were used only as color/style references for the black, green, white, and red visual direction. Ad images are not embedded in the website or deployed from `public/`. Add more owner-approved project photos when available.
 
 ## Connect a Real Form Backend
 

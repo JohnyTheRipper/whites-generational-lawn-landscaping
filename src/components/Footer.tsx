@@ -22,7 +22,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-brand-forestDark text-white">
+    <footer className="border-t-2 border-brand-red bg-brand-ink text-white">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.05fr_0.95fr_0.8fr] lg:px-8">
         <div>
           <Logo />

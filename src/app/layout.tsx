@@ -26,10 +26,10 @@ export const metadata: Metadata = {
     siteName: business.businessName,
     images: [
       {
-        url: `${siteRoot}/images/lawn-hero.svg`,
-        width: 1800,
-        height: 900,
-        alt: "Illustrated lawn and landscaping scene"
+        url: `${siteRoot}/images/banner.jpg`,
+        width: 960,
+        height: 502,
+        alt: "Close-up of green grass with morning dew"
       }
     ]
   },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: business.seo.openGraphTitle,
     description: business.seo.openGraphDescription,
-    images: [`${siteRoot}/images/lawn-hero.svg`]
+    images: [`${siteRoot}/images/banner.jpg`]
   },
   icons: {
     icon: assetPath("/favicon.svg"),

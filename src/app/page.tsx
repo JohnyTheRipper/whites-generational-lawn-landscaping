@@ -59,7 +59,7 @@ const trustItems = [
   },
   {
     title: "Work shown through photos",
-    description: "Project photos can be added from real completed jobs when available.",
+    description: "Supplied site photos are used now, with room to add more completed-work photos later.",
     icon: ImageIcon
   }
 ];
@@ -72,14 +72,15 @@ export default function HomePage() {
       <BusinessSchema />
       <section className="relative min-h-[660px] overflow-hidden bg-brand-forestDark text-white">
         <Image
-          src={assetPath("/images/lawn-hero.svg")}
+          src={assetPath("/images/flat_lawn_1.jpg")}
           alt=""
           fill
           sizes="100vw"
           priority
-          className="object-cover object-center opacity-[0.88]"
+          className="object-cover object-center opacity-[0.9]"
         />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(5,46,22,0.96)_0%,rgba(5,46,22,0.82)_48%,rgba(5,46,22,0.34)_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(5,5,5,0.92)_0%,rgba(6,20,10,0.86)_48%,rgba(6,20,10,0.36)_100%)]" />
+        <div className="absolute inset-x-0 bottom-0 h-2 bg-brand-red" />
         <div className="relative mx-auto flex min-h-[660px] max-w-7xl items-center px-4 py-14 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <p className="text-sm font-black uppercase tracking-[0.16em] text-brand-leaf">
@@ -95,7 +96,7 @@ export default function HomePage() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-forest px-5 py-3 text-base font-black text-white transition hover:bg-brand-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-red px-5 py-3 text-base font-black text-white transition hover:bg-brand-redDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
               >
                 {business.primaryCta}
                 <ArrowRight className="h-5 w-5" aria-hidden="true" />
@@ -191,11 +192,11 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_0.95fr] lg:px-8">
           <figure className="relative min-h-[360px] overflow-hidden rounded-lg bg-brand-forestDark shadow-rugged sm:min-h-[460px]">
             <Image
-              src={assetPath("/images/property-care.svg")}
-              alt="Placeholder image for lawn care, mulch beds, shrubs, and outdoor property work"
+              src={assetPath("/images/Bushes_1.jpg")}
+              alt="Trimmed shrubs beside a clean lawn and landscape bed edge"
               fill
               sizes="(min-width: 1024px) 48vw, 100vw"
-              className="object-cover"
+              className="object-cover object-center"
             />
           </figure>
           <div>
@@ -252,10 +253,10 @@ export default function HomePage() {
       <section className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-            <SectionHeading eyebrow="Gallery" title="Project Photo Placeholders">
+            <SectionHeading eyebrow="Gallery" title="Supplied Lawn and Landscaping Photos">
               <p>
-                The gallery is designed for real Facebook and customer-job photos. Current images
-                are clearly labeled placeholders until real project photos are supplied.
+                The gallery now uses the supplied site images. More completed-work photos can be
+                added as they are approved.
               </p>
             </SectionHeading>
             <Link
@@ -295,7 +296,7 @@ export default function HomePage() {
           <div className="flex flex-col gap-3 sm:flex-row">
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-forest px-5 py-3 text-base font-black text-white transition hover:bg-brand-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-red px-5 py-3 text-base font-black text-white transition hover:bg-brand-redDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-leaf"
             >
               Request a Free Estimate
             </Link>

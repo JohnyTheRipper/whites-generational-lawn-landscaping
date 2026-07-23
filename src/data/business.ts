@@ -39,9 +39,8 @@ export type GalleryItem = {
   alt: string;
   category: string;
   caption: string;
-  label: "Placeholder" | "Before" | "After";
+  label: string;
   area?: string;
-  placeholder: boolean;
 };
 
 export type ServiceArea = {
@@ -377,64 +376,28 @@ export const business = {
   ],
   gallery: [
     {
-      title: "Freshly mowed lawn placeholder",
-      imageSrc: "/gallery/lawn-mowing-placeholder.svg",
-      alt: "Placeholder illustration for a freshly mowed lawn project",
+      title: "Clean mowing lines across an open lawn",
+      imageSrc: "/images/flat_lawn_1.jpg",
+      alt: "Freshly mowed lawn with clean mowing lines and trees in the background",
       category: "Lawn mowing",
-      caption: "Placeholder for a real mowing project photo from the business.",
-      label: "Placeholder",
-      area: "Jacksonville or Piney Green",
-      placeholder: true
+      caption: "A supplied lawn-care photo showing a clean, maintained finish across an open property.",
+      label: "Lawn care photo"
     },
     {
-      title: "Mulched bed placeholder",
-      imageSrc: "/gallery/mulch-placeholder.svg",
-      alt: "Placeholder illustration for fresh mulch in a landscape bed",
-      category: "Mulching",
-      caption: "Placeholder for a real mulch installation photo.",
-      label: "Placeholder",
-      area: "Jacksonville or Piney Green",
-      placeholder: true
-    },
-    {
-      title: "Pine straw placeholder",
-      imageSrc: "/gallery/pine-straw-placeholder.svg",
-      alt: "Placeholder illustration for pine straw installation",
-      category: "Pine straw",
-      caption: "Placeholder for a real pine straw project photo.",
-      label: "Placeholder",
-      area: "Jacksonville or Piney Green",
-      placeholder: true
-    },
-    {
-      title: "Decorative rock placeholder",
-      imageSrc: "/gallery/rock-placeholder.svg",
-      alt: "Placeholder illustration for decorative rock landscaping",
-      category: "Decorative rock",
-      caption: "Placeholder for a real decorative rock installation photo.",
-      label: "Placeholder",
-      area: "Jacksonville or Piney Green",
-      placeholder: true
-    },
-    {
-      title: "Shrub trimming placeholder",
-      imageSrc: "/gallery/shrub-trimming-placeholder.svg",
-      alt: "Placeholder illustration for trimmed shrubs and clean landscape beds",
+      title: "Trimmed shrubs and maintained lawn edge",
+      imageSrc: "/images/Bushes_1.jpg",
+      alt: "Trimmed shrubs beside a maintained lawn and landscape bed edge",
       category: "Shrub trimming",
-      caption: "Placeholder for a real pruning or trimming project photo.",
-      label: "Placeholder",
-      area: "Jacksonville or Piney Green",
-      placeholder: true
+      caption: "A supplied landscaping photo showing shrubs, lawn, and bed edges kept neat.",
+      label: "Landscaping photo"
     },
     {
-      title: "Seasonal cleanup placeholder",
-      imageSrc: "/gallery/cleanup-placeholder.svg",
-      alt: "Placeholder illustration for seasonal yard cleanup",
-      category: "Spring cleanup",
-      caption: "Placeholder for a real cleanup before-and-after project photo.",
-      label: "Placeholder",
-      area: "Jacksonville or Piney Green",
-      placeholder: true
+      title: "Healthy grass close-up",
+      imageSrc: "/images/banner.jpg",
+      alt: "Close-up of green grass blades with morning dew",
+      category: "Lawn maintenance",
+      caption: "A supplied lawn-care visual used to support the site while more project photos are gathered.",
+      label: "Lawn detail"
     }
   ] satisfies GalleryItem[],
   faqs: [

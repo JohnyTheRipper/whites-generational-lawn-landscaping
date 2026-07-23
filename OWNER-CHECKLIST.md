@@ -25,11 +25,11 @@ This checklist is for internal project follow-up and is not displayed on the pub
 - Whether the company applies herbicides
 - Whether photo uploads should be enabled
 - Facebook page URL verification
-- Real project photos
+- Additional real project photos
 - Customer testimonials
-- Logo files
-- Brand colors
+- Final logo source files
+- Final brand colors, if they differ from the ad-inspired black, green, white, and red theme
 
-## Placeholder Images
+## Current Images
 
-The current visuals are SVG placeholders in `public/images/` and `public/gallery/`. Replace them with owner-approved project photos when available. Do not copy photos from Facebook unless the owner provides permission or the images are clearly downloadable and legally reusable.
+The site currently uses supplied images from `public/images/`: `flat_lawn_1.jpg`, `Bushes_1.jpg`, `banner.jpg`, and `Icon+Logo.jpg`. The ad files live in `reference/ads/` as style references only and should not be placed on the public website. Add more owner-approved project photos when available.
