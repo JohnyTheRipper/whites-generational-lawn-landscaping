@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#14532d"/>
+  <path d="M0 392C170 320 330 330 490 392C668 462 815 450 985 372C1072 332 1134 330 1200 352V630H0Z" fill="#365314"/>
+  <path d="M82 500c118-178 334-306 566-328-70 222-242 360-462 372L82 500Z" fill="#84cc16" opacity="0.9"/>
+  <path d="M145 520c150-118 288-206 466-318" stroke="#fefce8" stroke-width="22" stroke-linecap="round"/>
+  <text x="76" y="128" fill="#fefce8" font-family="Arial, sans-serif" font-size="58" font-weight="800">White's Generational</text>
+  <text x="78" y="190" fill="#d9f99d" font-family="Arial, sans-serif" font-size="34" font-weight="700">Lawn &amp; Landscaping, Inc.</text>
+  <text x="78" y="252" fill="#fefce8" font-family="Arial, sans-serif" font-size="28">Jacksonville and Piney Green, NC</text>
+</svg>

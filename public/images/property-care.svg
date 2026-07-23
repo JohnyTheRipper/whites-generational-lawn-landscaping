@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Property care placeholder image</title>
+  <desc id="desc">Illustrated lawn, mulch, shrubs, and cleanup tools placeholder.</desc>
+  <rect width="1200" height="900" fill="#fefce8"/>
+  <rect y="420" width="1200" height="480" fill="#166534"/>
+  <path d="M0 500C160 430 320 440 475 506C620 568 804 556 955 484C1065 432 1135 428 1200 452V900H0Z" fill="#3f6212"/>
+  <path d="M130 515H610C650 515 682 548 682 588V650H86V560C86 535 105 515 130 515Z" fill="#92400e"/>
+  <path d="M145 495C248 435 451 430 584 496C450 535 290 536 145 495Z" fill="#a16207"/>
+  <circle cx="235" cy="462" r="52" fill="#14532d"/>
+  <circle cx="330" cy="438" r="72" fill="#166534"/>
+  <circle cx="455" cy="462" r="56" fill="#15803d"/>
+  <path d="M780 640L1028 392" stroke="#854d0e" stroke-width="26" stroke-linecap="round"/>
+  <path d="M1004 380L1082 298" stroke="#facc15" stroke-width="40" stroke-linecap="round"/>
+  <path d="M742 682C806 602 916 610 970 694C882 738 802 736 742 682Z" fill="#84cc16"/>
+  <path d="M82 112C165 82 300 84 402 116" fill="none" stroke="#14532d" stroke-width="10" stroke-linecap="round" opacity="0.78"/>
+  <path d="M104 152C210 122 322 126 430 154" fill="none" stroke="#84cc16" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+</svg>
